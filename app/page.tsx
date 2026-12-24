@@ -288,6 +288,17 @@ export default function FaviconManager() {
           </div>
           
           <div className="flex items-center gap-3">
+            <Button variant="ghost" size="sm" asChild>
+              <a
+                href="https://github.com/canadian-ai/favicon-generator"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="View the source code on GitHub"
+              >
+                <Github className="size-4 sm:mr-1.5" />
+                <span className="hidden sm:inline">GitHub</span>
+              </a>
+            </Button>
             <BrandThemeToggle />
             {user && (
               <div className="flex items-center gap-2 text-sm text-muted-foreground">
@@ -418,7 +429,17 @@ export default function FaviconManager() {
           <div className="flex items-center gap-3">
             <CaiLogo className="size-5 text-foreground" />
             <div className="flex flex-col">
-              <span>Open source from Canadian AI.</span>
+              <span>
+                Open source from Canadian AI.{" "}
+                <a
+                  href="https://github.com/canadian-ai/favicon-generator"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="underline underline-offset-4 hover:text-foreground"
+                >
+                  View the code on GitHub
+                </a>
+              </span>
               <span className="text-xs opacity-80">Built in Montréal by Canadian AI.</span>
             </div>
           </div>
